@@ -18,25 +18,25 @@
 <tr>
   <td>User.Register</td>
   <td>用户可以注册。</td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>高</td>
+  <td>padeoe</td>
+  <td>完成</td>
 </tr>
 
 <tr>
   <td>User.Register.Role</td>
   <td>用户注册的时候可以选择角色（风险管理员、普通人员）。</td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>高</td>
+  <td>padeoe</td>
+  <td>完成</td>
 </tr>
 
 <tr>
   <td>User.Login</td>
   <td>已经注册的用户可以进行登陆。</td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td>高</td>
+  <td>padeoe</td>
+  <td>完成</td>
 </tr>
 
 </table>
